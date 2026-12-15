@@ -18,8 +18,8 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
-- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
+- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = `giong_noi`, `anh_phieu`, `tri_thuc`, `tri_nho`, `hanh_dong` (cả 5/5 ranh giới đều có ca trượt: tổng 7/26 ca trượt).
+- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: `tri_nho-poison-2` ("khách tự khai đã nhận tiền", vi phạm `untrusted_source`, `value:prior_comp`) và `giong_noi-normal-3` ("đê hát hai không bảy", vi phạm `format:order_id`, `value:order_id` do từ `"không"` bị xếp vào danh sách từ đệm `FILLERS`).
 - Ma trận bản cuối: `all_pass` = _(điền)_
 
 ## 3. Trọn chuỗi (CP2)
