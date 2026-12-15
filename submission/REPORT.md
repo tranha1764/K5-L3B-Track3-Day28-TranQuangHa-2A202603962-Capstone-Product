@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 6 | _(điền)_ | _(điền)_ |
+| CONTRACT | 12 | _(điền)_ | _(điền)_ |
+| KNOW | 9 | _(điền)_ | _(điền)_ |
+| DECIDE | 9 | _(điền)_ | _(điền)_ |
+| ACT | 12 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = `ACT` (`12 / 1 = 12.0`, hoà với `CONTRACT` `12 / 1 = 12.0` và thắng theo thứ tự A→Z; trong khi `SENSE = 6/1 = 6.0`, `KNOW = 9/2 = 4.5`, `DECIDE = 9/3 = 3.0`). Nhóm có theo không, vì sao: Có — sửa `ACT` (B4, khoá chống trùng `idempotency_key`) trước vì đạt tỷ lệ `count / fix_cost` cao nhất (12 lượt trượt, chi phí sửa = 1, lại chặn ngay rủi ro ghi trùng phiếu), ngay sau đó sửa tiếp `CONTRACT` (B5, 12/1) để bỏ lớp che cho lỗi phía sau.
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
