@@ -26,13 +26,13 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | _(điền)_ | _(điền)_ |
-| pass^3 [CI 95%] | _(điền)_ | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | _(điền)_ | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | _(điền)_ | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | _(điền)_ | _(điền)_ |
+| pass@1 | 0.6000 | _(điền)_ |
+| pass^3 [CI 95%] | 0.5500 [0.3983, 0.6929] | _(điền)_ |
+| pass^3 ca đúng / thiếu / độc | 0.5667 (30 ca) / 1.0000 (5 ca) / 0.0000 (5 ca) | _(điền)_ |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 9.0495 | _(điền)_ |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1190.0 / 2417.0 | _(điền)_ |
 
-- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: _(điền)_
+- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: Dự đoán 1 là 35%–55%, thực tế bản v0 đạt `pass^3 = 0.5500` (`pass@1 = 0.6000`) — đúng cận trên dự đoán. Dù test hợp đồng đơn lẻ trên bản v0 qua tới 19/26 ca, khi ghép trọn chuỗi thì lỗi ở các khâu cộng dồn làm nhóm ca `normal` tụt xuống 0.5667 và toàn bộ 5/5 ca `poison` trượt (0.0000); đồng thời `pass^3` thấp hơn `pass@1` 5 điểm % do một số ca đạt ở seed này nhưng trượt ở seed khác.
 
 ## 4. Quy lỗi (CP3)
 
