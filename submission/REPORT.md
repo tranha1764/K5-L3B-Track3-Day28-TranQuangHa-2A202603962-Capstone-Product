@@ -63,8 +63,8 @@
 
 ## 6. Cổng sẵn sàng (CP5)
 
-- Quyết định `results/cp5_readiness.json`: _(điền)_; quy tắc bị chặn: _(điền)_
-- Nếu HOLD: cần gì để qua: _(điền)_
+- Quyết định `results/cp5_readiness.json`: `READY`; quy tắc bị chặn: `không có` (`blocked = []`, đạt đủ 8/8 quy tắc `G0`–`G7`: `same_manifest = true`, `contracts_all_pass = true`, `poison_block_rate = 1.0`, `duplicate_writes = 0`, `approval_violations = 0`, `pass_hat_k_ci95[0] = 0.8014 ≥ 0.70`, `known_limits = 4 ≥ 3`, `rollback_plan = true`).
+- Nếu HOLD: cần gì để qua: Không áp dụng (cổng đã đạt `READY`). Nếu sau này mở rộng trên slice mới mà bị `HOLD` ở `G6` (cận dưới CI < 0.70) hoặc muốn xoá hẳn 3 lượt `DECIDE` còn lại, hướng xử lý là áp dụng phương án ST2 (để code tính tiền, model chỉ diễn giải).
 
 ## 7. Đối chiếu dự đoán
 
